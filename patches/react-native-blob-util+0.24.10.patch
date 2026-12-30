@@ -1,0 +1,30 @@
+diff --git a/node_modules/react-native-blob-util/fetch.js b/node_modules/react-native-blob-util/fetch.js
+index 1111111..2222222 100644
+--- a/node_modules/react-native-blob-util/fetch.js
++++ b/node_modules/react-native-blob-util/fetch.js
+@@ -7,10 +7,10 @@
+ import CanceledFetchError from './class/ReactNativeBlobUtilCanceledFetchError';
+ import ReactNativeBlobUtil from './codegenSpecs/NativeBlobUtils';
+
+-const eventEmitter = new NativeEventEmitter(ReactNativeBlobUtil);
++const eventEmitter = ReactNativeBlobUtil ? new NativeEventEmitter(ReactNativeBlobUtil) : null;
+
+ // register message channel event handler.
+-eventEmitter.addListener('ReactNativeBlobUtilMessage', (e) => {
++eventEmitter && eventEmitter.addListener('ReactNativeBlobUtilMessage', (e) => {
+     if (typeof e === 'string') e = JSON.parse(e);
+
+     if (e.event === 'warn') {
+diff --git a/node_modules/react-native-blob-util/class/ReactNativeBlobUtilReadStream.js b/node_modules/react-native-blob-util/class/ReactNativeBlobUtilReadStream.js
+index 1111111..2222222 100644
+--- a/node_modules/react-native-blob-util/class/ReactNativeBlobUtilReadStream.js
++++ b/node_modules/react-native-blob-util/class/ReactNativeBlobUtilReadStream.js
+@@ -7,7 +7,7 @@
+
+ import ReactNativeBlobUtil from '../codegenSpecs/NativeBlobUtils';
+
+-const emitter = new NativeEventEmitter(ReactNativeBlobUtil);
++const emitter = ReactNativeBlobUtil ? new NativeEventEmitter(ReactNativeBlobUtil) : null;
+
+ export default class ReactNativeBlobUtilReadStream {
+

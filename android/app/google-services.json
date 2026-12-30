@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874082825351",
+    "project_id": "courtmatch-1680e",
+    "storage_bucket": "courtmatch-1680e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874082825351:android:b05c91d0f0d15d02deb422",
+        "android_client_info": {
+          "package_name": "com.a.courtmatch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMH469dLQLrleAYQh9tsi4DT3pZ2AIBUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

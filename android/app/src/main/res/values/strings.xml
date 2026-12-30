@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CourtMatch</string>
+    <string moduleConfig="true" name="CodePushDeploymentKey">EmE9NvhaPl1aGyDuF2jt4Hiu_UHqaq1cfG5</string>
+    <string moduleConfig="true" name="CodePushServerUrl">https://codepush.appsonair.com</string>
+</resources>

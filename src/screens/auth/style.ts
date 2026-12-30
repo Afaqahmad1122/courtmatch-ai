@@ -1,0 +1,180 @@
+import { StyleSheet } from 'react-native'
+import font from '../../constants/font.style'
+import { myColors } from '../../constants/theme'
+import { normalize } from '../../utils/responsive'
+
+const styles = StyleSheet.create({
+    welcomeTxt: {
+        textAlign: 'center',
+        fontFamily: font[800],
+        color: myColors.neutral,
+        fontSize: normalize(22),
+        marginTop: normalize(70),
+    },
+    welcomeMidTxt: {
+        fontFamily: font[700],
+        color: myColors.primary,
+    },
+    logoContainer: {
+        gap: normalize(16),
+        alignItems: 'center',
+        marginTop: normalize(48),
+        marginBottom: normalize(24),
+    },
+    logoTxt: {
+        textAlign: 'center',
+        fontFamily: font[800],
+        color: myColors.neutral,
+        fontSize: normalize(22),
+    },
+    actionContainer: {
+        alignItems: 'center',
+        height: normalize(48),
+        justifyContent: 'center',
+    },
+    actionTxt: {
+        fontFamily: font[600],
+        color: myColors.primary,
+    },
+    orContainer: {
+        alignItems: "center",
+        flexDirection: 'row',
+        marginVertical: normalize(14),
+    },
+    orTxt: {
+        fontFamily: font[500],
+        color: myColors.neutral70,
+        marginHorizontal: normalize(8),
+    },
+    gaContainer: {
+        flex: 1,
+        borderRadius: 4,
+        borderWidth: 1.5,
+        gap: normalize(8),
+        flexDirection: 'row',
+        alignItems: 'center',
+        height: normalize(48),
+        justifyContent: 'center',
+        marginVertical: normalize(10),
+        borderColor: myColors.neutral80,
+    },
+    gaTxt: {
+        fontFamily: font[600],
+        color: myColors.neutral,
+    },
+    chooserLogo: {
+        gap: normalize(8),
+        alignItems: 'center',
+        marginTop: normalize(64),
+        marginBottom: normalize(32),
+    },
+    loginWithTxt: {
+        width: '100%',
+        textAlign: 'center',
+        fontFamily: font[700],
+        fontSize: normalize(16),
+        color: myColors.neutral40,
+        marginBottom: normalize(8),
+    },
+    tabsContainer: {
+        gap: normalize(8),
+        width: '100%',
+        flexDirection: 'row',
+        borderRadius: 4,
+        padding: normalize(8),
+        marginBottom: normalize(16),
+        backgroundColor: myColors.primary99,
+        shadowColor: '#5D5A88',
+        shadowOpacity: 0.1,
+        shadowRadius: 4,
+        shadowOffset: { width: 0, height: 2 },
+        elevation: 2,
+    },
+    tab: {
+        flex: 1,
+        height: normalize(36),
+        alignItems: 'center',
+        justifyContent: 'center',
+        borderRadius: 2,
+        paddingHorizontal: normalize(16),
+    },
+    tabActiveItem: {
+        flex: 1,
+        height: normalize(36),
+        alignItems: 'center',
+        justifyContent: 'center',
+        borderRadius: 4,
+        paddingHorizontal: normalize(16),
+        backgroundColor: myColors.primary,
+    },
+    tabTxt: {
+        fontSize: normalize(14),
+        fontFamily: font[700],
+        color: myColors.primary60,
+    },
+    tabTxtActiveItem: {
+        fontSize: normalize(14),
+        fontFamily: font[700],
+        color: myColors.white,
+    },
+    errorBox: {
+        gap: normalize(8),
+        borderRadius: 4,
+        flexDirection: 'row',
+        alignItems: 'flex-start',
+        width: '100%',
+        paddingVertical: normalize(8),
+        paddingHorizontal: normalize(16),
+        marginBottom: normalize(16),
+        backgroundColor: myColors.error95,
+    },
+    errorBoxTxt: {
+        flex: 1,
+        fontFamily: font[400],
+        fontSize: normalize(14),
+        lineHeight: normalize(20),
+        letterSpacing: 0.14,
+        color: myColors.error,
+    },
+    ssoBtnContainer: {
+        gap: normalize(16),
+        marginBottom: normalize(8),
+    },
+    ssoBtn: {
+        width: '100%',
+        borderRadius: 4,
+        borderWidth: 1.5,
+        gap: normalize(8),
+        flexDirection: 'row',
+        alignItems: 'center',
+        height: normalize(48),
+        justifyContent: 'center',
+        paddingHorizontal: normalize(16),
+        borderColor: myColors.neutral80,
+    },
+    ssoBtnTxt: {
+        fontSize: normalize(14),
+        fontFamily: font[700],
+        color: myColors.neutral,
+    },
+    generalTxt: {
+        fontFamily: font[400],
+        color: myColors.neutral40,
+    },
+    emailTxt: {
+        textAlign: 'center',
+        fontFamily: font[700],
+        fontSize: normalize(16),
+        color: myColors.neutral40,
+    },
+    questionContainer: {
+        gap: normalize(8),
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'center',
+        marginVertical: normalize(20),
+    },
+
+});
+
+export default styles;
